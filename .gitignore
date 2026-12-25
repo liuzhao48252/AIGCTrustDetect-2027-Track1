@@ -1,0 +1,17 @@
+/input/
+/output/
+/run/
+/weights/
+/private/
+/tools/
+/logs/
+.venv*/
+__pycache__/
+*.npz
+*.npy
+*.joblib
+*.pt
+*.bin
+*.exe
+*.zip
+*.log
